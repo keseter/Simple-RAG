@@ -1,0 +1,49 @@
+Food:
+- Almonds
+- Apples
+- Bananas
+- Bell Peppers
+- Bread
+- Broccoli
+- Butter
+- Carrots
+- Cheese
+- Chicken Breast
+- Chocolate
+- Cereal
+- Coffee
+- Eggs
+- Flour
+- Garlic
+- Granola Bars
+- Ground Beef
+- Honey
+- Ice Cream
+- Jam
+- Lettuce
+- Milk
+- Mushrooms
+- Oatmeal
+- Olive Oil
+- Onions
+- Orange Juice
+- Pasta
+- Peanut Butter
+- Potatoes
+- Rice
+- Salmon
+- Shampoo
+- Soda
+- Spinach
+- Strawberries
+- Sugar
+- Tea
+- Tomatoes
+- Yogurt
+
+Household:
+- Dish Soap
+- Laundry Detergent
+- Paper Towels
+- Shampoo
+- Toilet Paper
